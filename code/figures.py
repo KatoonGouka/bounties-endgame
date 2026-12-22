@@ -41,8 +41,8 @@ for k, nu_ in enumerate([0.02, 0.05, 0.10]):
     ax.plot(Ss, bs_, label=rf'$\nu={nu_}$ ($b^*={bstar(nu_):.2f}$, dead zone $S\geq{dz:.0f}$)', lw=1.1, **styles[k])
 ax.set_xlabel(r'effective stack $S$ (pot $=1$)')
 ax.set_ylabel(r'bounty threshold $\beta^*$ (pot units)')
-ax.set_xlim(0, 30); ax.set_ylim(0, 6)
-ax.legend(fontsize=7.5, loc='upper left')
+ax.set_xlim(0, 16); ax.set_ylim(0, 6)
+ax.legend(fontsize=7.5, loc='lower center', bbox_to_anchor=(0.5, 1.0))
 fig.tight_layout(); fig.savefig(OUT + 'fig_b_beta_star.png', dpi=300); plt.close(fig)
 
 # (c) CARA b* vs pot
@@ -56,7 +56,7 @@ ax.set_xlabel('pot (chips)')
 ax.set_ylabel(r'optimal bet $b^*=\ln(1+s)/\gamma$ (chips)')
 ax.set_ylim(0, 75)
 ax.text(95, 72, r'caps $\ln 2/\gamma$ (dotted)', fontsize=7.5, color='0.3')
-ax.legend(fontsize=7.5, loc='center right')
+ax.legend(fontsize=7.5, loc='lower center', bbox_to_anchor=(0.5, 1.0), ncol=4, columnspacing=1.2)
 fig.tight_layout(); fig.savefig(OUT + 'fig_c_cara.png', dpi=300); plt.close(fig)
 
 # (d) bluff ratio vs size, covered bluffer vs covering bluffer

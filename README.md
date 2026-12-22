@@ -4,7 +4,7 @@
 
 ## Reproduce the calculations
 
-The [version 1.0 replication archive](https://github.com/KatoonGouka/bounties-endgame/raw/refs/tags/v1.0/bounties_endgame_supplement.zip) contains the article, figures, Python scripts and this guide. Extract the archive and run the commands below from the directory containing this README. Calculations require Python 3, NumPy and SciPy (including `scipy.optimize.milp`). The revision was checked with NumPy 2.4.6 and SciPy 1.17.1. Numerical scripts print their results. LP and mixed-integer solutions use floating-point HiGHS arithmetic. To regenerate the four figures, install Matplotlib and run `python code/figures.py`.
+The [version 1.1 replication archive](https://github.com/KatoonGouka/bounties-endgame/raw/refs/tags/v1.1/bounties_endgame_supplement.zip) contains the article, figures, Python scripts and this guide. Extract the archive and run the commands below from the directory containing this README. Calculations require Python 3, NumPy and SciPy (including `scipy.optimize.milp`). The revision was checked with NumPy 2.4.6 and SciPy 1.17.1. Numerical scripts print their results. LP and mixed-integer solutions use floating-point HiGHS arithmetic. To regenerate the four figures, install Matplotlib and run `python code/figures.py`.
 
 | Paper result | Command | What to compare |
 | --- | --- | --- |
@@ -12,7 +12,8 @@ The [version 1.0 replication archive](https://github.com/KatoonGouka/bounties-en
 | Equilibrium multiplicity | `python code/task1_2_nash.py` | Five equilibrium summaries on a 12-size grid for 34 parameter triples, the supply-equality examples and the threshold tie |
 | Scarce bluffs | `python code/task2_corner.py` | Continuous construction against a fine size grid, including the short-stack check/shove case |
 | Covered bettor | `python code/task3_covered.py` | Call and bluff frequencies, the covered value hand’s gain at a shove, and three grids on which the shove wins, ties or loses |
-| Graded hands, Table 1 | `python code/task4b_fine.py` | Both shove denominators and the minimum/maximum near-all-in mass, including the 0.01-pot bounty |
+| Graded hands, Table 1 | `python code/task4c_ranges.py` | Minimum and maximum of both shove frequencies over all optimal bettor strategies, and the largest smaller size |
+| Graded hands, bounty sweep | `python code/task4b_fine.py` | One optimal strategy at each quarter-pot bounty, and the minimum/maximum near-all-in mass, including the 0.01-pot bounty |
 | Several streets, Section 5 | `python code/task5_nstreet.py` | Seeded zero-sum schedule sweep and both ends of the full-game equilibrium payoff range for each schedule at external bounties of 0, 7/20 and 2 |
 | Tournament equity, Table 2 | `python code/task6b_curve.py` | Continuous, quarter-chip and coarse-menu bet sizes and break-even bounties, plus the ICM bluff requirements at the optimal smaller bet and shove |
 | ICM finite-menu equilibria | `python code/task6_icm.py` | Independent mixed-integer checks on the coarse menu |
